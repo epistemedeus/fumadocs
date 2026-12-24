@@ -1,18 +1,15 @@
 core:changelogs:
-  - content: "---\npackages:\n  fumadocs-core:\n    type: patch\n---\n\n### Delete folders and files of the loader storage completely\n\n- Deleting a folder with `recursive` also deletes its nested folders.\n- A page that is deleted and written again is listed once in the page tree.\n"
-    filename: 2026-12-24-storage-delete.md
-    v: 0.0.0
-  - content: "---\npackages:\n  \"@fumari/image-size\":\n    type: patch\n---\n\n### Read the size of large WebP images\n\n- Images over 512 KB no longer fail with `unrecognized file format`.\n"
-    filename: 2026-12-24-image-size-large-webp.md
+  - content: "---\npackages:\n  \"@fumari/image-size\":\n    type: patch\n---\n\n### Read the size of more SVG images\n\n- A `viewBox` can separate its values with commas, several spaces or line breaks, like `0,0,100,50`.\n- Attributes like `data-height` or `data-viewBox` are no longer read as the size, and an empty `width` or `height` falls back to the `viewBox`.\n"
+    filename: 2026-12-24-image-size-svg-viewbox.md
     v: 0.0.0
 core:packages:
-  - id: npm:@fumadocs/ai-chat
-    updated: false
   - id: npm:@fumadocs/astro
     updated: false
-  - id: npm:@fumadocs/base-ui
-    updated: true
+  - id: npm:@fumadocs/ai-chat
+    updated: false
   - id: npm:@fumadocs/asyncapi
+    updated: false
+  - id: npm:@fumadocs/base-ui
     updated: false
   - id: npm:@fumadocs/changelog
     updated: false
@@ -22,43 +19,41 @@ core:packages:
     updated: false
   - id: npm:@fumadocs/content-collections
     updated: false
+  - id: npm:fumadocs-core
+    updated: false
   - id: npm:create-fumadocs-app
-    updated: true
-  - changelogIds:
-      - 2026-12-24-storage-delete.md
-    id: npm:fumadocs-core
-    updated: true
-  - id: npm:create-fumadocs-versions
-    updated: true
+    updated: false
   - id: npm:fumadocs-epub
+    updated: false
+  - id: npm:create-fumadocs-versions
     updated: false
   - id: npm:@fumadocs/factory
     updated: false
   - id: npm:@fumadocs/graphql
     updated: false
-  - id: npm:@fumadocs/json-schema
-    updated: false
   - changelogIds:
-      - 2026-12-24-image-size-large-webp.md
+      - 2026-12-24-image-size-svg-viewbox.md
     id: npm:@fumari/image-size
     updated: true
+  - id: npm:@fumadocs/json-schema
+    updated: false
   - id: npm:@fumadocs/language
     updated: false
-  - id: npm:@fumadocs/linear
-    updated: false
   - id: npm:@fumadocs/local-content
+    updated: false
+  - id: npm:@fumadocs/linear
     updated: false
   - id: npm:@fumadocs/local-html
     updated: false
   - id: npm:@fumadocs/local-md
     updated: false
-  - id: npm:fumadocs-mdx
-    updated: false
   - id: npm:@fumadocs/mdx-remote
     updated: false
-  - id: npm:@fumadocs/notion
+  - id: npm:fumadocs-mdx
     updated: false
   - id: npm:fumadocs-obsidian
+    updated: false
+  - id: npm:@fumadocs/notion
     updated: false
   - id: npm:fumadocs-openapi
     updated: false
@@ -66,103 +61,71 @@ core:packages:
     updated: false
   - id: npm:@fumari/oxc-wasm
     updated: false
+  - id: npm:fumadocs-python
+    updated: false
   - id: npm:fumadocs-preview
     updated: false
   - id: npm:@fumadocs/radix-ui
-    updated: true
-  - id: npm:fumadocs-python
-    updated: false
-  - id: npm:@fumadocs/satteri
     updated: false
   - id: npm:@fumadocs/sanity
     updated: false
-  - id: npm:shared-api
+  - id: npm:@fumadocs/satteri
     updated: false
   - id: npm:@fumari/stf
     updated: false
-  - id: npm:@fumadocs/tailwind
-    updated: false
   - id: npm:@fumadocs/story
+    updated: false
+  - id: npm:shared-api
+    updated: false
+  - id: npm:@fumadocs/tailwind
     updated: false
   - id: npm:fumadocs-twoslash
     updated: false
   - id: npm:fumadocs-typescript
     updated: false
-  - id: npm:fumadocs-ui
-    updated: true
   - id: npm:@fumadocs/vite
+    updated: false
+  - id: npm:fumadocs-ui
     updated: false
 npm:packages:
   - id: npm:@fumadocs/base-ui
   - id: npm:fumadocs-core
   - id: npm:@fumadocs/radix-ui
   - id: npm:fumadocs-ui
-  - id: npm:@fumadocs/ai-chat
   - id: npm:@fumadocs/astro
+  - id: npm:@fumadocs/ai-chat
   - id: npm:@fumadocs/asyncapi
   - id: npm:@fumadocs/changelog
   - id: npm:@fumadocs/cli
   - id: npm:@fumadocs/content
   - id: npm:@fumadocs/content-collections
   - id: npm:create-fumadocs-app
-  - id: npm:create-fumadocs-versions
   - id: npm:fumadocs-epub
+  - id: npm:create-fumadocs-versions
   - id: npm:@fumadocs/factory
   - id: npm:@fumadocs/graphql
-  - id: npm:@fumadocs/json-schema
   - id: npm:@fumari/image-size
+  - id: npm:@fumadocs/json-schema
   - id: npm:@fumadocs/language
-  - id: npm:@fumadocs/linear
   - id: npm:@fumadocs/local-content
+  - id: npm:@fumadocs/linear
   - id: npm:@fumadocs/local-html
   - id: npm:@fumadocs/local-md
-  - id: npm:fumadocs-mdx
   - id: npm:@fumadocs/mdx-remote
-  - id: npm:@fumadocs/notion
+  - id: npm:fumadocs-mdx
   - id: npm:fumadocs-obsidian
+  - id: npm:@fumadocs/notion
   - id: npm:fumadocs-openapi
   - id: npm:@fumadocs/openapi-standalone
   - id: npm:@fumari/oxc-wasm
-  - id: npm:fumadocs-preview
   - id: npm:fumadocs-python
-  - id: npm:@fumadocs/satteri
+  - id: npm:fumadocs-preview
   - id: npm:@fumadocs/sanity
-  - id: npm:shared-api
+  - id: npm:@fumadocs/satteri
   - id: npm:@fumari/stf
-  - id: npm:@fumadocs/tailwind
   - id: npm:@fumadocs/story
+  - id: npm:shared-api
+  - id: npm:@fumadocs/tailwind
   - id: npm:fumadocs-twoslash
   - id: npm:fumadocs-typescript
   - id: npm:@fumadocs/vite
-  - id: npm:docs
-  - id: npm:example-astro
-  - id: npm:example-astro-i18n
-  - id: npm:example-astro-min
-  - id: npm:example-asyncapi
-  - id: npm:example-content-collections
-  - id: npm:example-graphql
-  - id: npm:example-i18n
-  - id: npm:example-marble-cms
-  - id: npm:example-next
-  - id: npm:example-next-local-html
-  - id: npm:example-next-local-md
-  - id: npm:example-next-min
-  - id: npm:example-next-static
-  - id: npm:example-obsidian
-  - id: npm:example-openapi
-  - id: npm:example-python
-  - id: npm:example-react-router
-  - id: npm:example-react-router-i18n
-  - id: npm:example-react-router-min
-  - id: npm:example-react-router-rsc
-  - id: npm:example-react-router-spa
-  - id: npm:example-tanstack-start
-  - id: npm:example-tanstack-start-local-md
-  - id: npm:example-tanstack-start-i18n
-  - id: npm:example-tanstack-start-min
-  - id: npm:example-tanstack-start-openapi
-  - id: npm:example-tanstack-start-spa
-  - id: npm:example-tanstack-start-story
-  - id: npm:example-waku-i18n
-  - id: npm:example-waku
-  - id: npm:example-radix-ui
